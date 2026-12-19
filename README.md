@@ -1,8 +1,8 @@
 # The Pillow's Alibi: One Funny Line
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-The%20Pillow's%20Alibi-blue)](https://make.fun/c/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entry: one line, 122 chars](https://img.shields.io/badge/entry-1%20line%20%C2%B7%20122%20chars-green)](https://make.fun/c/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
+[![make.fun · u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078.svg)](https://make.fun/c/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
+[![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/uzytry/u-kiencx-pillow-alibi-entry/rank.svg)](https://make.fun/c/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
+[![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/uzytry/u-kiencx-pillow-alibi-entry/reward.svg)](https://make.fun/c/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
 Entry for the make.fun competition
 [**The Pillow's Alibi: One Funny Line**](https://make.fun/c/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078):
